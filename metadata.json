@@ -1,0 +1,6 @@
+{
+  "name": "CRISPR-Cas9 Genetik Keşif Platformu",
+  "description": "Lise öğrencileri için etkileşimli, oyunlaştırılmış ve çevrimdışı çalışabilen Türkçe CRISPR-Cas9 gen düzenleme eğitim platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
